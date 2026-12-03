@@ -1,0 +1,10 @@
+import puppeteer from 'puppeteer';
+import { readFileSync } from 'node:fs';
+const html = readFileSync(new URL('./page.html', import.meta.url), 'utf8');
+const browser = await puppeteer.launch({ args: ['--no-sandbox', '--force-color-profile=srgb'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 1024, height: 1024, deviceScaleFactor: 1 });
+await page.setContent(html, { waitUntil: 'networkidle0' });
+await page.screenshot({ path: new URL('./entry.png', import.meta.url).pathname, type: 'png' });
+await browser.close();
+console.log('rendered');

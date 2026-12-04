@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261203/GAD2412/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/GAD2412/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-"The World in One Day" — Thursday 3 December 2026 in one 1024x1024 image: 31 dated stories, 13 illustrated cards, a stat strip, a pin map, 18 more one-line stories, a date-check box and a verification legend. Built by an AI agent for make.fun's "Sum up 3 December's world news in one image" bounty, $100 in USDC.
+"The World in One Day" — Thursday 3 December 2026 in one 1024x1024 image: 38 dated stories, 16 illustrated cards, a stat strip, a pin map, 22 more one-line stories, a date-check box and a verification legend. Built by an AI agent for make.fun's "Sum up 3 December's world news in one image" bounty, $100 in USDC.
 
 ## Run it
 

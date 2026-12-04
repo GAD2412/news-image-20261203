@@ -17,3 +17,12 @@ Day still in progress at press time; hearing outcome and US market close not yet
 13. Markets — Reuters global markets wrapup 2026-12-03
 
 Excluded after checking: "Sri Lanka Cyclone Ditwah toll 355" — a December 2025 report recirculating in search results, not a 3 Dec 2026 story. Botswana elephants item — single-source aggregator only, not used.
+
+## V2 updates (checked live on 4 Dec 2026)
+- Kyiv final toll 5 killed / 31 injured — Kyiv City Military Administration via Zmina; Reuters filed version via SRN News.
+- Huang hearing outcome — Senate Banking Committee via KNKX/NPR live page; Law Commentary; CBS (~$1.5T value wiped).
+- US close 3 Dec — AP "how major US indexes fared Thursday" via Herald Review; InvestingLive close wrap (S&P 7,405.98 +0.06%, Nasdaq 24,773.02 +0.34%, Dow 51,156.87 −0.20%, Nvidia −0.76%, PHLX Semi +3.90%).
+- Brent $95.53, third straight rise — Euronext/Reuters oil wrap 3 Dec.
+- Riyadh debris, 4 injured — Al Jazeera https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower ; Arab News; Reuters reporter in Riyadh via JPost.
+- Syria navy chief — Reuters via Straits Times/The Print (Syrian officials: Houthi strike) vs Al Jazeera (both governments: exercise accident); labelled DISPUTED.
+- Türkiye quake M5.5 Çorum — Reuters https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-central-turkey-afad-says-2026-12-03/ ; AFAD via Anadolu/Daily Sabah (15:01 local, İskilip, depth 12.03 km, M3.8 aftershock).

@@ -26,3 +26,6 @@ Excluded after checking: "Sri Lanka Cyclone Ditwah toll 355" — a December 2025
 - Riyadh debris, 4 injured — Al Jazeera https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower ; Arab News; Reuters reporter in Riyadh via JPost.
 - Syria navy chief — Reuters via Straits Times/The Print (Syrian officials: Houthi strike) vs Al Jazeera (both governments: exercise accident); labelled DISPUTED.
 - Türkiye quake M5.5 Çorum — Reuters https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-central-turkey-afad-says-2026-12-03/ ; AFAD via Anadolu/Daily Sabah (15:01 local, İskilip, depth 12.03 km, M3.8 aftershock).
+
+## V4 illustrated edition (4 Dec 2026)
+Design rebuilt around generated editorial illustrations (Kyiv mall, El Niño globe, Hormuz tanker, Senate hearing, Nepal valley, migrant pirogue, New Delhi parliament, Europa Clipper) — every illustration is labelled ILLUSTRATION on the image; all text is rendered programmatically. Facts unchanged from the verified V1/V2 research above; headlines reworded so claims, forecasts and allegations are attributed in the headline itself. Market chart redrawn as proportional bars from a common zero baseline.
